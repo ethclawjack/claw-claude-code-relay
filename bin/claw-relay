@@ -6,4 +6,7 @@
  * when installed via Homebrew or npm.
  */
 
-require('../dist/cli');
+const { CLI } = require('../dist/cli');
+const cli = new CLI();
+const args = process.argv.slice(2);
+cli.run(args).then((code) => process.exit(code));
