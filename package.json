@@ -1,6 +1,6 @@
 {
   "name": "claw-claude-code-relay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenClaw relay wrapper for Claude Code — auto-approves safe operations, hotkey support, configurable rules",
   "main": "dist/cli.js",
   "bin": {
