@@ -1,0 +1,45 @@
+{
+  "name": "claw-claude-code-relay",
+  "version": "1.0.0",
+  "description": "OpenClaw relay wrapper for Claude Code — auto-approves safe operations, hotkey support, configurable rules",
+  "main": "dist/cli.js",
+  "bin": {
+    "claw-relay": "./bin/claw-relay"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "openclaw",
+    "relay",
+    "cli",
+    "automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "js-yaml": "^4.1.0",
+    "node-pty": "^1.0.0",
+    "yaml": "^2.5.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.0",
+    "@types/node": "^20.14.0",
+    "chai": "^4.4.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}

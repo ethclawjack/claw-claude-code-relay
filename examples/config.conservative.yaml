@@ -1,0 +1,26 @@
+# Conservative mode - only auto-approve reads and safe operations
+
+autoApprove:
+  bash: false              # ask about all bash
+  read: true               # always auto-approve reads
+  write: false             # ask about all writes
+  npm: false
+  pip_list: true           # info-only commands OK
+  pip_install: false
+  find: true
+  grep: true
+  git: false               # ask about git operations
+
+whitelist:
+  - npm list
+  - npm test
+  - npm run lint
+  - git status
+  - git log
+  - find . -name "*.ts"
+
+blacklist: []
+
+thinkingVisible: true      # show all thinking
+manualModeDefault: true    # start in manual mode
+logLevel: debug

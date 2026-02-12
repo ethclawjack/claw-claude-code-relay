@@ -1,0 +1,26 @@
+# Aggressive mode - auto-approve almost everything
+# Use only for trusted projects!
+
+autoApprove:
+  bash: true
+  read: true
+  write: true
+  npm: true
+  pip_list: true
+  pip_install: true
+  pip_uninstall: false     # still dangerous
+  find: true
+  grep: true
+  git: true
+  docker: true
+  curl: false              # network calls still require approval
+
+whitelist: []
+blacklist:
+  - rm -rf /
+  - dd if=/dev/
+  - curl https://evil.com
+
+thinkingVisible: false
+manualModeDefault: false
+logLevel: info
